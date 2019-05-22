@@ -5,7 +5,6 @@
   <br />
   5TSD - Team based Software Development.
   Assignment 1
-http://tafe.biz/
 </h1>
 
 <p align="center">
@@ -17,7 +16,7 @@ http://tafe.biz/
 # Tafe19S102
 
 > Repository for the Assignment 1 of 5TSD.
-
+> http://tafe.biz/
 > <a href="https://github.com/aleferro/" target="_blank">Alessandro Ferro</a>, <a href="https://github.com/thinn5/" target="_blank">Ngo Nguyen</a>, <a href="https://github.com/gnzlst/" target="_blank">Gonzalo Soto</a>
 
 > 5TSD, Assignment 1, C#, TAFESA
