@@ -17,19 +17,22 @@
         is responsible to develop one of these functional areas (Note: The Finance function has already been done).
         Given the program in LEARN, you are required to add codes so that each function should be able to perform these
         core functions:</p>
-    <ul>
-        <li>Create new records</li>
-        <li>Update the existing record</li>
-        <li>And delete the existing records</li>
-    </ul>
-
+    <p>
+        <ul>
+            <li>Create new records</li>
+            <li>Update the existing record</li>
+            <li>And delete the existing records</li>
+        </ul>
+    </p>
     <p>Each team member should confirm one of the following functional area to develop. e.g.</p>
-    <ul>
-        <li>Personal Info (e.g. PersonalID, FirstName, LastName, DOB, Gender, Email Address, MobilePhone)</li>
-        <li>Contact Details (e.g. ContactID, FirstName, LastName, CompanyName, MobilePhone)</li>
-        <li>Appointment info (e.g. AppointmentID, EventName, Location, EventDate, StartTime, EndTime)</li>
-        <li>Shopping List info (e.g. ShoppingItemID, ShopName, NameOfItem, ShoppingDate, PriceQuoted)</li>
-    </ul>
+    <p>
+        <ul>
+            <li>Personal Info (e.g. PersonalID, FirstName, LastName, DOB, Gender, Email Address, MobilePhone)</li>
+            <li>Contact Details (e.g. ContactID, FirstName, LastName, CompanyName, MobilePhone)</li>
+            <li>Appointment info (e.g. AppointmentID, EventName, Location, EventDate, StartTime, EndTime)</li>
+            <li>Shopping List info (e.g. ShoppingItemID, ShopName, NameOfItem, ShoppingDate, PriceQuoted)</li>
+        </ul>
+    </p>
     <p>
         The initial application was developed under an open source project in the C# .NET platform. You may be
         experiencing the skill differences from an open source project. You can totally rebuild the application to suit
