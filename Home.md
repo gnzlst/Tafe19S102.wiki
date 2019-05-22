@@ -12,3 +12,14 @@
 </p>
 
 <br />
+
+# Tafe19S102
+
+> Repository for the Assignment 1 of 5TSD.
+
+> <a href="https://github.com/aleferro/">Alessandro Ferro</a>, <a href="https://github.com/thinn5/">Ngo Nguyen</a>, <a href="https://github.com/gnzlst/">Gonzalo Soto</a>
+
+> 5TSD, Assignment 1, C#, TAFESA
+
+[![Build Status](http://img.shields.io/travis/badges/badgerbadgerbadger.svg?style=flat-square)](https://travis-ci.org/badges/badgerbadgerbadger) 
+[![License](http://img.shields.io/:license-mit-blue.svg?style=flat-square)](http://badges.mit-license.org) 
