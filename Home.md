@@ -26,7 +26,7 @@
 
 ## Team
 
-> Or Contributors/People
+> Contributors
 
 | <a href="#" target="_blank">**WEBSITE**</a> | <a href="#" target="_blank">**WEBSITE**</a> | <a href="#" target="_blank">**WEBSITE**</a> |
 | :---: |:---:| :---:|
