@@ -17,7 +17,7 @@
 
 > Repository for the Assignment 1 of 5TSD.
 
-> <a href="https://github.com/aleferro/">Alessandro Ferro</a>, <a href="https://github.com/thinn5/">Ngo Nguyen</a>, <a href="https://github.com/gnzlst/">Gonzalo Soto</a>
+> <a href="https://github.com/aleferro/" target="_blank">Alessandro Ferro</a>, <a href="https://github.com/thinn5/" target="_blank">Ngo Nguyen</a>, <a href="https://github.com/gnzlst/" target="_blank">Gonzalo Soto</a>
 
 > 5TSD, Assignment 1, C#, TAFESA
 
