@@ -16,18 +16,18 @@
         core functions:</p>
     <p class="justify">
         <ul>
-            <li>Create new records</li>
-            <li>Update the existing record</li>
-            <li>And delete the existing records</li>
+            <li><strong>Create new records</strong></li>
+            <li><strong>Update the existing record</strong></li>
+            <li><strong>And delete the existing records</strong></li>
         </ul>
     </p>
     <p class="justify">Each team member should confirm one of the following functional area to develop. e.g.</p>
     <p class="justify">
         <ul>
-            <li>Personal Info (e.g. PersonalID, FirstName, LastName, DOB, Gender, Email Address, MobilePhone)</li>
-            <li>Contact Details (e.g. ContactID, FirstName, LastName, CompanyName, MobilePhone)</li>
-            <li>Appointment info (e.g. AppointmentID, EventName, Location, EventDate, StartTime, EndTime)</li>
-            <li>Shopping List info (e.g. ShoppingItemID, ShopName, NameOfItem, ShoppingDate, PriceQuoted)</li>
+            <li><strong>Personal Info</strong> (e.g. PersonalID, FirstName, LastName, DOB, Gender, Email Address, MobilePhone)</li>
+            <li><strong>Contact Details</strong> (e.g. ContactID, FirstName, LastName, CompanyName, MobilePhone)</li>
+            <li><strong>Appointment info</strong> (e.g. AppointmentID, EventName, Location, EventDate, StartTime, EndTime)</li>
+            <li><strong>Shopping List info</strong> (e.g. ShoppingItemID, ShopName, NameOfItem, ShoppingDate, PriceQuoted)</li>
         </ul>
     </p>
     <p class="justify">
