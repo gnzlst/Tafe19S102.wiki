@@ -1,4 +1,4 @@
-<p>
+<p class="justify">
         ITWorks director would like to further develop an existing open source project so that the employees would be
         able to use it without cost. The director would like to sponsor the project with minimum costs. He realized that
         the project is a small and short-term project. ITWorks would like to fork the project and call it as
