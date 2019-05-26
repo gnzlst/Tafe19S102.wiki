@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  Solution to 5TSD - Assignment 1.
+  Solution for 5TSD - Assignment 1.
 </p>
 
 <br />
